@@ -126,36 +126,42 @@ El desarrollo técnico se encuentra organizado en la organización de GitHub [**
 │   ├── FASE 1/
 │   │   ├── Alexis Margas Arce/
 │   │   ├── Benjamin Gonzalez Araya/
-│   │   ├── Nicolas Diaz Pavez/
+│   │   └── Nicolas Diaz Pavez/
 │   ├── FASE 2/
 │   │   ├── Alexis Margas Arce/
 │   │   ├── Benjamin Gonzalez Araya/
-│   │   ├── Nicolas Diaz Pavez/
-│   │   └── General-Equipo-7/
+│   │   └── Nicolas Diaz Pavez/
 │   └── FASE 3/
-│       └── Benjamin Gonzalez Araya/
+│       ├── Alexis Margas Arce/
+│       ├── Benjamin Gonzalez Araya/
+│       └── Nicolas Diaz Pavez/
 ├── Documentos/
-│   ├── Mockups/              # Propuestas visuales del sistema
-│   ├── Presentaciones/       # Presentaciones de avance por fase
+│   ├── Evidencias de documentacion/  # Arquitectura, QA, seguridad, auditoría y gestión
+│   ├── Mockups/                      # Propuestas visuales del sistema
+│   ├── Presentaciones/               # Presentaciones de avance por fase
 │   └── Recursos/
 │       ├── Equipo/
-│       └── Logos/            # Logos de LUM y Duoc UC
+│       └── Logos/                    # Logos de LUM y Duoc UC
+├── Informe_Final_Proyecto_APT_LUM_Natural_Care.docx
 └── README.md
 ```
 
 ### Criterio de organización
 
-- `Actividades/` contiene el trabajo académico organizado primero por fase y, cuando corresponde, por integrante.
-- `Documentos/` contiene los recursos comunes del proyecto, separados por tipo de material.
+- `Actividades/` contiene el trabajo académico organizado primero por fase (`FASE 1`, `FASE 2` y `FASE 3`) y por integrante.
+- `Documentos/` contiene los recursos comunes del proyecto, separados por tipo de material (`Evidencias de documentacion/`, `Mockups/`, `Presentaciones/` y `Recursos/`).
 - `Recursos/Logos/` conserva los archivos de identidad visual usados por el proyecto.
-- `General-Equipo-7/` identifica los documentos compartidos de la Fase correspondiente.
+- `Informe_Final_Proyecto_APT_LUM_Natural_Care.docx` consolida el informe final del Proyecto APT (portada institucional, *abstract* bilingüe, relevancia, competencias del perfil de egreso, intereses profesionales, factibilidad, conclusiones individuales y reflexión en inglés).
 
 ## Cómo encontrar la documentación
 
 | Si buscas... | Revisa... |
 |---|---|
-| Autoevaluaciones individuales de la Fase 1 | [`Actividades/FASE 1/Alexis Margas Arce`](./Actividades/FASE%201/Alexis%20Margas%20Arce), [`Benjamin Gonzalez Araya`](./Actividades/FASE%201/Benjamin%20Gonzalez%20Araya) y [`Nicolas Diaz Pavez`](./Actividades/FASE%201/Nicolas%20Diaz%20Pavez) |
-| Documentos compartidos de la Fase 2 | [`Actividades/FASE 2/General-Equipo-7`](./Actividades/FASE%202/General-Equipo-7) |
+| Informe Final del Proyecto APT (`.docx`) | [`Informe_Final_Proyecto_APT_LUM_Natural_Care.docx`](./Informe_Final_Proyecto_APT_LUM_Natural_Care.docx) |
+| Documentación técnica, arquitectura, QA, seguridad y auditoría | [`Documentos/Evidencias de documentacion/docs/README.md`](./Documentos/Evidencias%20de%20documentacion/docs/README.md) |
+| Autoevaluaciones y definiciones de la Fase 1 | [`Actividades/FASE 1/Alexis Margas Arce`](./Actividades/FASE%201/Alexis%20Margas%20Arce), [`Benjamin Gonzalez Araya`](./Actividades/FASE%201/Benjamin%20Gonzalez%20Araya) y [`Nicolas Diaz Pavez`](./Actividades/FASE%201/Nicolas%20Diaz%20Pavez) |
+| Guías e informes de la Fase 2 | [`Actividades/FASE 2`](./Actividades/FASE%202) |
+| Diarios de reflexión de la Fase 3 | [`Actividades/FASE 3/Alexis Margas Arce`](./Actividades/FASE%203/Alexis%20Margas%20Arce), [`Benjamin Gonzalez Araya`](./Actividades/FASE%203/Benjamin%20Gonzalez%20Araya) y [`Nicolas Diaz Pavez`](./Actividades/FASE%203/Nicolas%20Diaz%20Pavez) |
 | Mockups y referencias visuales | [`Documentos/Mockups`](./Documentos/Mockups) |
 | Presentaciones del proyecto | [`Documentos/Presentaciones`](./Documentos/Presentaciones) |
 | Logos de LUM y Duoc UC | [`Documentos/Recursos/Logos`](./Documentos/Recursos/Logos) |
